@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ali AkbaÅŸ | Seramik UstasÄ± - Fayans, Banyo, Mutfak, Zemin Kaplama</title>
+<meta name="description" content="Ali AkbaÅŸ - Seramik ustasÄ±. Seramik dÃ¶ÅŸeme, fayans uygulamasÄ±, banyo yenileme, mutfak tadilatÄ±, zemin kaplama ve duÅŸ alanÄ± uygulamalarÄ±. WhatsApp'tan hemen teklif alÄ±n.">
+<meta name="theme-color" content="#0f4c5c">
+<style>
+:root{
+  --teal:#0f4c5c; --teal-d:#0a3641; --sand:#f6f1e9; --terra:#e07a3f; --ink:#1d2a2e; --muted:#5d6b70; --wa:#25d366; --wa-d:#1ebe5a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--sand);line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+
+/* Header */
+header{position:sticky;top:0;z-index:20;background:rgba(246,241,233,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e4dccd}
+.nav{display:flex;align-items:center;justify-content:space-between;height:58px}
+.brand{font-weight:800;letter-spacing:.2px;color:var(--teal)}
+.brand span{color:var(--terra)}
+.nav a.call{background:var(--teal);color:#fff;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600}
+
+/* Hero with tile pattern */
+.hero{background:var(--teal);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;opacity:.12;
+  background-image:
+    linear-gradient(#fff 1px,transparent 1px),
+    linear-gradient(90deg,#fff 1px,transparent 1px);
+  background-size:44px 44px}
+.hero .wrap{position:relative;padding:54px 18px 60px}
+.tag{display:inline-block;background:rgba(255,255,255,.14);padding:5px 12px;border-radius:999px;font-size:13px;margin-bottom:16px}
+h1{font-size:clamp(30px,7vw,52px);line-height:1.1;margin-bottom:14px}
+h1 em{font-style:normal;color:#ffc58f}
+.hero p{max-width:560px;color:#d6e6ea;font-size:17px;margin-bottom:26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;border:0;cursor:pointer;transition:.15s}
+.btn.wa{background:var(--wa);color:#04210f}
+.btn.wa:hover{background:var(--wa-d)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+
+section{padding:52px 0}
+h2{font-size:clamp(24px,5vw,34px);color:var(--teal);margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:28px}
+
+/* Services */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:#fff;border-radius:16px;padding:22px;border:1px solid #eadfcd;box-shadow:0 2px 0 #eadfcd;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(15,76,92,.12)}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--sand);display:grid;place-items:center;font-size:24px;margin-bottom:12px}
+.card h3{font-size:18px;margin-bottom:6px;color:var(--teal-d)}
+.card p{color:var(--muted);font-size:15px}
+
+/* Why */
+.why{background:#fff;border-top:1px solid #eadfcd;border-bottom:1px solid #eadfcd}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.pt{padding:4px 0}
+.pt b{display:block;color:var(--terra);font-size:15px;margin-bottom:2px}
+.pt span{color:var(--muted);font-size:15px}
+
+/* Form */
+.formbox{background:#fff;border-radius:20px;padding:26px;border:1px solid #eadfcd;max-width:640px;margin:0 auto;box-shadow:0 10px 30px rgba(15,76,92,.08)}
+label{display:block;font-weight:600;font-size:14px;margin:16px 0 6px;color:var(--teal-d)}
+input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid #d9cfbd;border-radius:10px;font:inherit;background:#fffdf9;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,76,92,.15)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:480px){.row{grid-template-columns:1fr}}
+.formbox .btn{width:100%;justify-content:center;margin-top:22px}
+.note{font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
+.err{color:#b3261e;font-size:13px;margin-top:6px;display:none}
+
+/* Contact */
+.contact{text-align:center}
+.phone{font-size:clamp(26px,6vw,38px);font-weight:800;color:var(--teal);display:inline-block;margin:6px 0 16px}
+footer{background:var(--teal-d);color:#a9c3c9;text-align:center;padding:22px 18px;font-size:14px;padding-bottom:90px}
+
+/* Floating WhatsApp */
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;background:var(--wa);color:#04210f;font-weight:700;padding:14px 18px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.25);display:flex;align-items:center;gap:8px}
+.fab:hover{background:var(--wa-d)}
+svg{width:22px;height:22px;fill:currentColor}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">Ali <span>AkbaÅŸ</span> Â· Seramik UstasÄ±</div>
+    <a class="call" href="tel:+905385620955">ðŸ“ž Ara</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="tag">Seramik Â· Fayans Â· Zemin Kaplama</span>
+    <h1>Temiz iÅŸÃ§ilik, <em>dÃ¼zgÃ¼n derz</em>, saÄŸlam uygulama.</h1>
+    <p>Banyo, mutfak ve zemin kaplama iÅŸlerinizde profesyonel seramik ustasÄ±. Metrekarenizi yazÄ±n, iÅŸi seÃ§in, WhatsApp'tan hemen teklif alÄ±n.</p>
+    <div class="btns">
+      <a class="btn wa" href="#teklif">
+        <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.200-3.4-8.300zM12 21.700c-1.800 0-3.500-.5-5-1.400l-.4-.2-3.800 1 1-3.700-.2-.4a9.800 9.800 0 0 1-1.500-5.200C2.100 6.500 6.600 2.100 12 2.100c2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.800-9.800 9.800zm5.400-7.300c-.3-.1-1.700-.9-2-1-.3-.1-.5-.1-.7.1-.2.300-.8 1-.9 1.100-.2.200-.3.200-.6.100a8 8 0 0 1-4-3.500c-.3-.5.3-.5.9-1.600.1-.2 0-.4 0-.5l-.9-2.100c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.1.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.600-.1 1.700-.7 2-1.400.2-.7.2-1.300.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg>
+        Ãœcretsiz Teklif Al
+      </a>
+      <a class="btn ghost" href="tel:+905385620955">ðŸ“ž 0538 562 09 55</a>
+    </div>
+  </div>
+</div>
+
+<section id="hizmetler">
+  <div class="wrap">
+    <h2>Hizmetlerimiz</h2>
+    <p class="sub">Evinizin Ä±slak ve yoÄŸun kullanÄ±lan alanlarÄ± iÃ§in komple Ã§Ã¶zÃ¼m.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">ðŸŸ«</div><h3>Seramik DÃ¶ÅŸeme</h3><p>Salon, mutfak, balkon ve teras iÃ§in dÃ¼zgÃ¼n, payandalÄ± ve saÄŸlam seramik dÃ¶ÅŸeme.</p></div>
+      <div class="card"><div class="ico">ðŸ§±</div><h3>Fayans UygulamasÄ±</h3><p>Duvar fayansÄ±, mutfak tezgÃ¢h arasÄ± ve dekoratif fayans iÅŸleri; hizalÄ± ve temiz derz.</p></div>
+      <div class="card"><div class="ico">ðŸ›</div><h3>Banyo Yenileme</h3><p>Eski kaplamayÄ± sÃ¶kÃ¼p yalÄ±tÄ±mdan kaplamaya kadar komple banyo yenileme.</p></div>
+      <div class="card"><div class="ico">ðŸ³</div><h3>Mutfak TadilatÄ±</h3><p>Zemin ve duvar kaplamalarÄ± dahil mutfaÄŸÄ±nÄ±zÄ± baÅŸtan yenileyin.</p></div>
+      <div class="card"><div class="ico">â¬œ</div><h3>Zemin Kaplama</h3><p>Ev, iÅŸ yeri ve ortak alanlar iÃ§in dayanÄ±klÄ± zemin kaplama uygulamalarÄ±.</p></div>
+      <div class="card"><div class="ico">ðŸš¿</div><h3>DuÅŸ AlanÄ± UygulamalarÄ±</h3><p>Su yalÄ±tÄ±mÄ±na dikkat edilen, eÄŸimi doÄŸru duÅŸ teknesi ve duÅŸ alanÄ± kaplamalarÄ±.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <h2>Neden Ali AkbaÅŸ?</h2>
+    <p class="sub">KÃ¼Ã§Ã¼k iÅŸten komple tadilata, aynÄ± titizlik.</p>
+    <div class="points">
+      <div class="pt"><b>âœ” DÃ¼zgÃ¼n iÅŸÃ§ilik</b><span>Seviye, derz ve hizaya dikkat edilir.</span></div>
+      <div class="pt"><b>âœ” Net bilgilendirme</b><span>Ä°ÅŸe baÅŸlamadan Ã¶nce ne yapÄ±lacaÄŸÄ± konuÅŸulur.</span></div>
+      <div class="pt"><b>âœ” Temiz Ã§alÄ±ÅŸma</b><span>Ä°ÅŸ bitince alan toparlanÄ±r.</span></div>
+      <div class="pt"><b>âœ” Kolay ulaÅŸÄ±m</b><span>WhatsApp'tan yazÄ±n, hÄ±zlÄ±ca dÃ¶nÃ¼ÅŸ yapÄ±lÄ±r.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="teklif">
+  <div class="wrap">
+    <h2 style="text-align:center">WhatsApp'tan Teklif Ä°steyin</h2>
+    <p class="sub" style="text-align:center">Formu doldurun, mesaj hazÄ±r ÅŸekilde WhatsApp'ta aÃ§Ä±lsÄ±n.</p>
+    <form class="formbox" id="f" novalidate>
+      <label for="ad">AdÄ±nÄ±z SoyadÄ±nÄ±z</label>
+      <input id="ad" type="text" placeholder="Ã–rn: Mehmet YÄ±lmaz" autocomplete="name">
+
+      <label for="is">YapÄ±lacak Ä°ÅŸ</label>
+      <select id="is">
+        <option value="">SeÃ§iniz...</option>
+        <option>Seramik DÃ¶ÅŸeme</option>
+        <option>Fayans UygulamasÄ±</option>
+        <option>Banyo Yenileme</option>
+        <option>Mutfak TadilatÄ±</option>
+        <option>Zemin Kaplama</option>
+        <option>DuÅŸ AlanÄ± UygulamasÄ±</option>
+        <option>DiÄŸer / BirkaÃ§ iÅŸ birden</option>
+      </select>
+
+      <div class="row">
+        <div>
+          <label for="m2">Alan (mÂ²)</label>
+          <input id="m2" type="number" inputmode="decimal" min="1" step="0.1" placeholder="Ã–rn: 25">
+        </div>
+        <div>
+          <label for="ilce">Semt / Ä°lÃ§e (isteÄŸe baÄŸlÄ±)</label>
+          <input id="ilce" type="text" placeholder="Ã–rn: KadÄ±kÃ¶y">
+        </div>
+      </div>
+
+      <label for="not">Notunuz (isteÄŸe baÄŸlÄ±)</label>
+      <textarea id="not" rows="3" placeholder="Eski kaplama sÃ¶kÃ¼lecek mi, malzeme kimden olacak vb."></textarea>
+
+      <div class="err" id="err">LÃ¼tfen yapÄ±lacak iÅŸi seÃ§in ve mÂ² deÄŸerini yazÄ±n.</div>
+
+      <button class="btn wa" type="submit">
+        <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.200-3.4-8.300zM12 21.700c-1.800 0-3.500-.5-5-1.400l-.4-.2-3.800 1 1-3.700-.2-.4a9.800 9.800 0 0 1-1.500-5.200C2.100 6.500 6.600 2.100 12 2.100c2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.800-9.800 9.800zm5.400-7.300c-.3-.1-1.700-.9-2-1-.3-.1-.5-.1-.7.1-.2.300-.8 1-.9 1.100-.2.200-.3.200-.6.100a8 8 0 0 1-4-3.500c-.3-.5.3-.5.9-1.600.1-.2 0-.4 0-.5l-.9-2.100c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.1.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.600-.1 1.700-.7 2-1.400.2-.7.2-1.300.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg>
+        WhatsApp'tan GÃ¶nder
+      </button>
+      <p class="note">Mesaj doÄŸrudan Ali AkbaÅŸ'Ä±n WhatsApp'Ä±na gider.</p>
+    </form>
+  </div>
+</section>
+
+<section class="contact" style="padding-top:10px">
+  <div class="wrap">
+    <h2>Ä°letiÅŸim</h2>
+    <a class="phone" href="tel:+905385620955">0538 562 09 55</a>
+    <div class="btns" style="justify-content:center">
+      <a class="btn wa" href="https://wa.me/905385620955" target="_blank" rel="noopener">WhatsApp'tan Yaz</a>
+      <a class="btn" style="background:var(--teal);color:#fff" href="tel:+905385620955">Hemen Ara</a>
+    </div>
+  </div>
+</section>
+
+<footer>Â© <span id="y"></span> Ali AkbaÅŸ Â· Seramik UstasÄ±</footer>
+
+<a class="fab" href="https://wa.me/905385620955" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.200-3.4-8.300zM12 21.700c-1.800 0-3.500-.5-5-1.400l-.4-.2-3.800 1 1-3.700-.2-.4a9.800 9.800 0 0 1-1.500-5.200C2.100 6.500 6.600 2.100 12 2.100c2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.800-9.800 9.800zm5.400-7.300c-.3-.1-1.700-.9-2-1-.3-.1-.5-.1-.7.1-.2.300-.8 1-.9 1.100-.2.200-.3.200-.6.100a8 8 0 0 1-4-3.500c-.3-.5.3-.5.9-1.600.1-.2 0-.4 0-.5l-.9-2.100c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.1.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.600-.1 1.700-.7 2-1.400.2-.7.2-1.300.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg>
+  WhatsApp
+</a>
+
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+document.getElementById('f').addEventListener('submit', function(e){
+  e.preventDefault();
+  var ad = document.getElementById('ad').value.trim();
+  var is = document.getElementById('is').value;
+  var m2 = document.getElementById('m2').value.trim();
+  var ilce = document.getElementById('ilce').value.trim();
+  var nt = document.getElementById('not').value.trim();
+  var err = document.getElementById('err');
+  if(!is || !m2 || Number(m2) <= 0){ err.style.display='block'; return; }
+  err.style.display='none';
+  var msg = 'Merhaba Ali Usta, siteden yazÄ±yorum.\n' +
+    (ad ? 'Ad: ' + ad + '\n' : '') +
+    'YapÄ±lacak iÅŸ: ' + is + '\n' +
+    'Alan: ' + m2 + ' mÂ²\n' +
+    (ilce ? 'Semt/Ä°lÃ§e: ' + ilce + '\n' : '') +
+    (nt ? 'Not: ' + nt + '\n' : '') +
+    'Teklif alabilir miyim?';
+  window.open('https://wa.me/905385620955?text=' + encodeURIComponent(msg), '_blank');
+});
+</script>
+</body>
+  </html>
+
